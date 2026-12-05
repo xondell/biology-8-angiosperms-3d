@@ -145,3 +145,14 @@ npm run preview
 [Открыть урок](https://xondell.github.io/biology-8-angiosperms-3d/)
 
 </div>
+
+## Command reference for this checkout
+
+Install dependencies with `npm ci` from the repository root. The commands below are declared in the checked-in manifest.
+
+| Command | Runs |
+| --- | --- |
+| `npm run build` | `node scripts/build.mjs` |
+| `npm run preview` | `python3 -m http.server 8080 --bind 127.0.0.1` |
+
+No automated test script is declared in this package; build/lint commands do not replace interaction checks.
